@@ -1,10 +1,12 @@
 addLayer("Po", {
     upgrades: {
-        "Point Boost I": {
+        11: {
+            title: "Point Boost I",
             description: "Increase point gain by 50%",
             cost: new Decimal(1),
         },
-        "Point Boost II": {
+        12: {
+            title: "Point Boost II",
             description: "Multiply point gain by 2",
             cost: new Decimal(2),
         }
