@@ -76,3 +76,13 @@ function maxTickLength() {
 // you can cap their current resources with this.
 function fixOldSave(oldVersion){
 }
+
+function getPointGen() {
+	if(!canGenPoints())
+		return new Decimal(0)
+
+	let gain = new Decimal(1)
+	if (hasUpgrade('p', 11)) gain = gain.times(1.5)
+	if (hasUpgrade('p', 12)) gain = gain.times(2)
+	return gain
+}	
