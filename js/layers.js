@@ -2,24 +2,30 @@ addLayer("Po", {
     upgrades: {
         11: {
             title: "Point Boost I",
-            description: "Increase point gain by 50%",
+            description: "Increase fragment gain by 50%",
             cost: new Decimal(1),
         },
         12: {
             title: "Point Boost II",
-            description: "Multiply point gain by 2",
+            description: "Multiply fragment gain by 2",
             cost: new Decimal(2),
         },
         13: {
             title: "Point Boost III",
-            description: "Increase point gain by 75%",
+            description: "Increase fragment gain by 75%",
             cost: new Decimal(3),
         },
         14: {
             title: "Gradual Point Boost",
-            description: "Further increase point gain based on Points",
+            description: "Further increase fragment gain based on Points",
             cost: new Decimal(5),
+        },
+        15: {
+            title: "Point-Fragment Boost",
+            description: "Further increase fragment gain based on Points",
+            cost: new Decimal(10),
         }
+        
     },
     name: "Points", // This is optional, only used in a few places, If absent it just uses the layer id.
     symbol: "Po", // This appears on the layer's node. Default is the id with the first letter capitalized
