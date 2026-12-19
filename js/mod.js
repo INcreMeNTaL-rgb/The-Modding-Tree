@@ -6,7 +6,7 @@ let modInfo = {
 
 	discordName: "",
 	discordLink: "",
-	initialStartPoints: new Decimal (10), // Used for hard resets and new players
+	initialStartPoints: new Decimal (0), // Used for hard resets and new players
 	offlineLimit: 1,  // In hours
 }
 
@@ -18,8 +18,9 @@ let VERSION = {
 
 let changelog = `<h1>Changelog:</h1><br>
 	<h3>v0.0</h3><br>
-		- Added things.<br>
-		- Added stuff.`
+		- Added Points.<br>
+		- Added Energy
+		- Added Fragments`
 
 let winText = `Congratulations! You have reached the end and beaten this game, but for now...`
 
@@ -82,7 +83,7 @@ function getPointGen() {
 		return new Decimal(0)
 
 	let gain = new Decimal(1)
-	if (hasUpgrade('p', 11)) gain = gain.times(1.5)
-	if (hasUpgrade('p', 12)) gain = gain.times(2)
+	if (hasUpgrade('Po', 11)) gain = gain.times(1.5)
+	if (hasUpgrade('Po', 12)) gain = gain.times(2)
 	return gain
-}	
+}
