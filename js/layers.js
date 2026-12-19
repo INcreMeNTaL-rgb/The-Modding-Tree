@@ -16,7 +16,7 @@ addLayer("Po", {
             cost: new Decimal(3),
         },
         14: {
-            title: "Point Boost IV",
+            title: "Gradual Point Boost",
             description: "Further increase point gain based on Points",
             cost: new Decimal(5),
         }
