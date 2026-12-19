@@ -9,6 +9,16 @@ addLayer("Po", {
             title: "Point Boost II",
             description: "Multiply point gain by 2",
             cost: new Decimal(2),
+        },
+        13: {
+            title: "Point Boost III",
+            description: "Increase point gain by 75%",
+            cost: new Decimal(3),
+        },
+        14: {
+            title: "Point Boost IV",
+            description: "Further increase point gain based on Points",
+            cost: new Decimal(5),
         }
     },
     name: "Points", // This is optional, only used in a few places, If absent it just uses the layer id.
