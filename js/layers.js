@@ -17,7 +17,7 @@ addLayer("Po", {
         },
         14: {
             title: "Gradual Point Boost",
-            description: "Further increase fragment gain based on Points",
+            description: "Further increase fragment gain based on fragment amount",
             cost: new Decimal(5),
         },
         15: {
@@ -35,9 +35,9 @@ addLayer("Po", {
 		points: new Decimal(0),
     }},
     color: "#ffffff",
-    requires: new Decimal(10), // Can be a function that takes requirement increases into account
+    requires: new Decimal(5), // Can be a function that takes requirement increases into account
     resource: "Points", // Name of prestige currency
-    baseResource: "points", // Name of resource prestige is based on
+    baseResource: "Fragments", // Name of resource prestige is based on
     baseAmount() {return player.points}, // Get the current amount of baseResource
     type: "normal", // normal: cost to gain currency depends on amount gained. static: cost depends on how much you already have
     exponent: 0.8, // Prestige currency exponent
